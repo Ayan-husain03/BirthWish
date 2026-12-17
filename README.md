@@ -1,1 +1,2 @@
-## This website has been by claude.Ai it is just a birthday wish for my sister
+## This is made by Ayan
+### This is for my sister zehra
